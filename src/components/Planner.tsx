@@ -247,7 +247,8 @@ export default function Planner() {
             </tbody>
           </table>
         </div>
-        {alloc.surplus > 0 && <p className="mt-3 text-xs text-ok">✓ {inr(alloc.surplus, false)}/mo is left after funding every goal.</p>}
+        {analyses.length === 0 && <p className="py-6 text-center text-sm text-ink3">Add a goal above, or start from a profile, to see your plan.</p>}
+        {analyses.length > 0 && alloc.surplus > 0 && <p className="mt-3 text-xs text-ok">✓ {inr(alloc.surplus, false)}/mo is left after funding every goal.</p>}
       </div>
 
       {/* FAN */}
